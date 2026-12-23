@@ -1,0 +1,6 @@
+{
+  "name": "TeleBrowse",
+  "description": "Dark-themed browser that captures web media directly to your Telegram Channel with a built-in channel media viewer.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
